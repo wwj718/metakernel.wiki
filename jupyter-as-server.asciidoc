@@ -20,5 +20,12 @@ kernel.execute("print('hello')",callbacks)
 嵌入问题
 操作iframe 传参 拿到结果 解析
 
+# 测略2
+直接观察websocket 比较简单
+
+# metakernel
+关于自己写kernel
+有一个实现 在fork里
+
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
