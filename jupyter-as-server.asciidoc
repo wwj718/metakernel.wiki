@@ -20,6 +20,12 @@ kernel.execute("print('hello')",callbacks)
 嵌入问题
 操作iframe 传参 拿到结果 解析
 
+```js
+var notebook = document.getElementById('notebook');
+code="print('hello')"
+notebook.contentWindow.targetFunction(code);
+```
+
 # 测略2
 直接观察websocket 比较简单
 
