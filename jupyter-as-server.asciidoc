@@ -36,5 +36,9 @@ notebook.contentWindow.targetFunction(code);
 # 问题
 iframe夸域
  http://stackoverflow.com/questions/26435653/how-do-i-embed-an-ipython-notebook-in-an-iframe-new
+
+ jupyter notebook --generate-config
+
+
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
