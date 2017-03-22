@@ -16,5 +16,9 @@ var kernel = IPython.notebook.kernel;
 kernel.execute("print('hello')",callbacks)
 ```
 
+# todo
+嵌入问题
+操作iframe 传参 拿到结果 解析
+
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
