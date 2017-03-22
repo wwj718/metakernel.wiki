@@ -1,0 +1,20 @@
+使用jupyter作为后端
+
+使用iframe嵌入
+操作iframe
+
+```
+var handle_output = function (data) {console.log(data);}
+
+var callbacks = {
+        iopub : {
+             output : handle_output,
+    }
+}
+
+var kernel = IPython.notebook.kernel;
+kernel.execute("print('hello')",callbacks)
+```
+
+# 参考
+*  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
