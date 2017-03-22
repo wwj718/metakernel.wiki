@@ -24,7 +24,7 @@ kernel.execute("print('hello')",callbacks)
 var notebook = document.getElementById('notebook');
 code="print('hello')"
 notebook.contentWindow.targetFunction(code);
-//notebook.contentWindow.postMessage("hr","*")  //postMessage
+//notebook.contentWindow.postMessage(code,"*")  //postMessage //http://www.cnblogs.com/rainman/archive/2011/02/20/1959325.html
 ```
 
 # 测略2
