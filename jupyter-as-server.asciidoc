@@ -33,6 +33,8 @@ notebook.contentWindow.targetFunction(code);
 关于自己写kernel
 有一个原理实现 zmq-pykernel 在fork里
 
-
+# 问题
+iframe夸域
+ http://stackoverflow.com/questions/26435653/how-do-i-embed-an-ipython-notebook-in-an-iframe-new
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
