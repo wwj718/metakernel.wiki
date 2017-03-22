@@ -41,5 +41,9 @@ iframe夸域
 c.NotebookApp.tornado_settings = { 'headers': { 'Content-Security-Policy': "frame-ancestors 'self' *" } }  !
 
 https://github.com/jupyter/notebook/issues/284
+
+# iframe布局
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
+
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
