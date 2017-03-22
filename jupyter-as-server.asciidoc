@@ -3,7 +3,7 @@
 使用iframe嵌入
 操作iframe
 
-```
+```js
 var handle_output = function (data) {console.log(data);}
 
 var callbacks = {
@@ -31,7 +31,8 @@ notebook.contentWindow.targetFunction(code);
 
 # metakernel
 关于自己写kernel
-有一个实现 在fork里
+有一个原理实现 zmq-pykernel 在fork里
+
 
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
