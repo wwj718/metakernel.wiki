@@ -40,5 +40,6 @@ iframe夸域
  jupyter notebook --generate-config
 c.NotebookApp.tornado_settings = { 'headers': { 'Content-Security-Policy': "frame-ancestors 'self' *" } }  !
 
+https://github.com/jupyter/notebook/issues/284
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
