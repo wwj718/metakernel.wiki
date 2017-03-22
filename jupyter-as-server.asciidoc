@@ -37,10 +37,15 @@ kernel.execute("print('hello')",callbacks)
 ```
 
 ```js
+window.addEventListener('message',function(e){
+            var data=e.data;
+            console.log("get back:"+data);
+        },false);
 var notebook = document.getElementById('notebook');
 code="print('hello')"
 //notebook.contentWindow.targetFunction(code);
 notebook.contentWindow.postMessage(code,"*")  //postMessage //http://www.cnblogs.com/rainman/archive/2011/02/20/1959325.html
+
 ```
 
 服务端 ~/.ipython/nbextensions
@@ -51,7 +56,9 @@ define(function(){
       function _on_load(){
                   console.info('--wwj lisen')
                   window.addEventListener('message', function(event){
-                  alert(event.data);    // 弹出"I was there!"
+//http://www.cnblogs.com/dolphinX/p/3464056.html
+                  console.log(event.data);    // 弹出"I was there!"
+window.parent.postMessage("back --wwj",'*');
       })
       }
 
