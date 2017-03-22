@@ -27,6 +27,8 @@ notebook.contentWindow.targetFunction(code);
 //notebook.contentWindow.postMessage(code,"*")  //postMessage //http://www.cnblogs.com/rainman/archive/2011/02/20/1959325.html
 ```
 
+http://jupyter-notebook.readthedocs.io/en/latest/extending/frontend_extensions.html  跨站 监听 目录权限问题
+https://carreau.gitbooks.io/jupyter-book/content/notebook-extensions.html 有限
 # 测略2
 直接观察websocket 比较简单
 
