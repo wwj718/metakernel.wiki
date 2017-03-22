@@ -1,5 +1,6 @@
 使用jupyter作为后端
 
+jupyter notebook --no-browser --port 5000 --ip=0.0.0.0
 使用iframe嵌入
 操作iframe
 
