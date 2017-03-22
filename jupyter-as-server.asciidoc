@@ -21,7 +21,7 @@ kernel.execute("print('hello')",callbacks)
 嵌入问题
 操作iframe 传参 拿到结果 解析
 
-(env) murp@murp-G41T-R3:~/.ipython/nbextensions$ cat ~/myn.html 
+(env) murp@murp-G41T-R3:~/.ipython/nbextensions$ cat ~/myn.html  (simplehttpserver 8000)
 
 
 ```html
@@ -90,6 +90,9 @@ https://github.com/jupyter/notebook/issues/284
 
 # iframe布局
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
+
+# todo
+把jupyter隐藏当server用 使用离线模式
 
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
