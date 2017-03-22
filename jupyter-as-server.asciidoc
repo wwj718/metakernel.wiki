@@ -16,9 +16,25 @@ var kernel = IPython.notebook.kernel;
 kernel.execute("print('hello')",callbacks)
 ```
 
-# todo
+# 前后端
 嵌入问题
 操作iframe 传参 拿到结果 解析
+
+(env) murp@murp-G41T-R3:~/.ipython/nbextensions$ cat ~/myn.html 
+
+
+```html
+<html>
+<title>wwj</title>
+<body>
+<iframe width="600" height="400" id="notebook" src="http://127.0.0.1:5000/notebooks/Untitled3.ipynb?token=c81b15a38f4fdfebe67cab0400b9feb0e60325f35baf7700" ></iframe>
+   <script>
+    console.log("wwjtest")
+    </script>
+</body>
+</html>
+
+```
 
 ```js
 var notebook = document.getElementById('notebook');
