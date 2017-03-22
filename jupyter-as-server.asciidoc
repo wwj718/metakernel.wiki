@@ -38,7 +38,7 @@ iframe夸域
  http://stackoverflow.com/questions/26435653/how-do-i-embed-an-ipython-notebook-in-an-iframe-new
 
  jupyter notebook --generate-config
-
+c.NotebookApp.tornado_settings = { 'headers': { 'Content-Security-Policy': "frame-ancestors 'self' *" } }  !
 
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
