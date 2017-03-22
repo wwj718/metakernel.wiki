@@ -94,5 +94,9 @@ https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
 # todo
 把jupyter隐藏当server用 使用离线模式
 
+# 环境记录
+jupyter 4.3.0
+ubuntu 14
+
 # 参考
 *  http://stackoverflow.com/questions/31357718/ipython-javascript-client-api
